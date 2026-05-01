@@ -1,0 +1,70 @@
+git init হলো Git ব্যবহার করার প্রথম ধাপ। সহজভাবে বললে, এটা দিয়ে তুমি একটা ফোল্ডারকে Git repository বানাও।
+
+🔹 git init কেন ব্যবহার করা হয়?
+যখন তুমি নতুন কোনো প্রোজেক্ট শুরু করো এবং সেই প্রোজেক্টের পরিবর্তন (change/history) ট্র্যাক করতে চাও, তখন git init ব্যবহার করো।
+
+🔹 git init এর কাজ কি?
+👉 এই কমান্ড চালালে তোমার বর্তমান ফোল্ডারের ভিতরে একটি hidden folder তৈরি হয়:
+.git/
+এই .git ফোল্ডারেই Git সব কিছু সংরক্ষণ করে, যেমন:
+
+
+commit history
+
+
+branches
+
+
+tracked files
+
+
+configuration
+
+
+
+🔹 সহজ ভাষায় বোঝা
+ধরো তুমি একটা project folder বানালে:
+my-project/
+এখন তুমি যদি লিখো:
+git init
+তাহলে এটা হয়ে যাবে:
+my-project/   ├── .git/   ├── file1.c   ├── file2.c
+👉 এখন থেকে Git জানবে:
+
+"এই project-এর সব change আমি track করবো"
+
+
+🔹 কখন ব্যবহার করবা?
+✔ নতুন project শুরু করলে
+✔ existing project-কে Git দিয়ে manage করতে চাইলে
+
+🔹 গুরুত্বপূর্ণ কথা
+
+
+git init একবারই করতে হয় (same project এ বারবার না)
+
+
+এটা local repository তৈরি করে (GitHub না)
+
+
+
+🔹 Real life example
+তুমি competitive programming practice করতেছো (যেমন Codeforces style problem solving):
+👉 তুমি একটা folder বানালে:
+Problem-Solving-Diary/
+👉 এরপর:
+git init
+👉 এখন তুমি প্রতিদিন problem solve করে commit করতে পারবা:
+git add .git commit -m "Solve 5 problems on conditions"
+👉 এতে করে তুমি দেখতে পারবা:
+
+
+কোন দিনে কি করছো
+
+
+progress track
+
+
+
+🔚 এক লাইনে
+👉 git init = “এই folder-টাকে Git দিয়ে track করা শুরু করো”
